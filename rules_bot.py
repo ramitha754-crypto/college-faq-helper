@@ -14,5 +14,5 @@ while True:
         print("Bot: Minimum attendance required is 75%")
     else:
         print("Bot: Sorry, I don't understand your question.")
-
+        
     
